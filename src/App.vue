@@ -3,9 +3,9 @@ import profileImage from './assets/melt-1.png'
 
 const publications = [
   {
-    year: '2026',
-    title: 'Pretext Reasoning: Scaling the Building Blocks of Interleaved Multimodal Reasoning',
-    authors: 'Jiawei Gu, Linjie Li, Yiming Liu, Yunzhuo Hao, Zhichao Peng, Huichen Will Wang, Guanzheng Chen, Luxin Xu, Xinyu Zhang, Luo Li, Disen Lan, Zican Hu, Mingyang Song, David Valente, Alex Jinpeng Wang, Yafu Li, Ganqu Cui, Zhengyuan Yang, Michael Qizhe Shieh, Yejin Choi, Ranjay Krishna, Yu Cheng',
+    year: 'NeurIPS 2026 poster',
+    title: 'ThinkMorph-SSL: Scaling Interleaved Multimodal Reasoning with Pretext Tasks',
+    authors: 'Jiawei Gu, Linjie Li, Yiming Liu, Yunzhuo Hao, Huichen Will Wang, Guanzheng Chen, Zhichao Peng, Luxin Xu, Xinyu Zhang, Luo Li, Disen Lan, Zican Hu, Mingyang Song, David Valente, Alex Jinpeng Wang, Yafu Li, Ganqu Cui, Zhengyuan Yang, Michael Qizhe Shieh, Yejin Choi, Ranjay Krishna, Yu Cheng',
     href: '#',
   },
 ]
