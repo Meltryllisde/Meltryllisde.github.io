@@ -6,7 +6,7 @@ const publications = [
     year: 'NeurIPS 2026 poster',
     title: 'ThinkMorph-SSL: Scaling Interleaved Multimodal Reasoning with Pretext Tasks',
     authors: 'Jiawei Gu, Linjie Li, Yiming Liu, Yunzhuo Hao, Huichen Will Wang, Guanzheng Chen, Zhichao Peng, Luxin Xu, Xinyu Zhang, Luo Li, Disen Lan, Zican Hu, Mingyang Song, David Valente, Alex Jinpeng Wang, Yafu Li, Ganqu Cui, Zhengyuan Yang, Michael Qizhe Shieh, Yejin Choi, Ranjay Krishna, Yu Cheng',
-    href: '#',
+    href: 'https://thinkmorph.github.io/ssl',
   },
 ]
 </script>
@@ -31,6 +31,8 @@ const publications = [
             I’m <strong>Zhichao Peng</strong>, a Master's student at the Central South University, advised by <a class="advisor-link" href="https://fingerrec.github.io/" target="_blank" rel="noreferrer"><strong>Prof. Alex Jinpeng Wang</strong><span>↗</span></a>. 
             <br />
             My research focuses on Multimodal Large Models and Embodied AI.
+            <br />
+            Former RMer
           </p>
           <div class="intro-links">
             <a href="mailto:inorymelt@gmail.com">Get in touch <span>↗</span></a>
