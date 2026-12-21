@@ -51,7 +51,7 @@ const publications = [
       <section id="publications" class="publications-section">
         <div class="section-heading">
           <!-- <p class="eyebrow">Selected work</p> -->
-          <h1>Publications</h1>
+          <h1>My Work</h1>
         </div>
 
         <div class="publication-list">
