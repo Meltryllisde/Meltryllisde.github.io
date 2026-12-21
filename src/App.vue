@@ -16,7 +16,7 @@ const publications = [
     <header class="site-header">
       <a class="wordmark" href="#top" aria-label="Home">Inory<span>.</span>Phieluh<span>.</span>Melt<span>.</span></a>
       <nav aria-label="Primary navigation">
-        <a href="#my work">Publications</a>
+        <a href="#publications">My work</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
