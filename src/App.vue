@@ -32,7 +32,7 @@ const publications = [
             <br />
             My research focuses on Multimodal Large Models and Embodied AI.
             <br />
-            Former RMer
+            Former RMer at <a href="https://github.com/HEU-Wings-of-Dream" target="_blank" rel="noreferrer"><strong>HEU-Wings-of-Dream</strong></a>.
           </p>
           <div class="intro-links">
             <a href="mailto:inorymelt@gmail.com">Get in touch <span>↗</span></a>
